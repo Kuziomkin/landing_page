@@ -39,20 +39,35 @@ nav .logo a {
     text-decoration: none;
 }
 
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+}
+
 .hamburger {
     display: none;
     cursor: pointer;
 }
 
-nav ul li a {
-    text-decoration: none;
-    color: #0d1a1b;
-    font-weight: 500;
-    transition: color 0.3s;
+.nav-links li {
+    list-style: none;
 }
 
-nav ul li a:hover {
-    color: #13daec;
+.nav-links li a {
+    text-decoration: none;
+    color: #0d1a1b;
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 0.5rem;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-links li a:hover {
+    background-color: #13daec;
+    color: #0d1a1b;
 }
 
 /* Hero Section */
