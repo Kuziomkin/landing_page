@@ -1,0 +1,265 @@
+/* General Styles */
+body {
+    font-family: 'Manrope', sans-serif;
+    background-color: #f8fbfc;
+    color: #0d1a1b;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    position: sticky;
+    top: 20px;
+    z-index: 1000;
+    margin: 0 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(248, 251, 252, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 15px 30px;
+    border-radius: 0.5rem;
+    border: 1px solid #e7f2f3;
+}
+
+nav .logo a {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #0d1a1b;
+    text-decoration: none;
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #0d1a1b;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #13daec;
+}
+
+/* Hero Section */
+#hero {
+    padding: 80px 20px;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    margin: 0;
+}
+
+.hero-content .subtitle {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #13daec;
+    margin: 10px 0;
+}
+
+.hero-content p {
+    font-size: 1rem;
+    margin: 20px 0;
+}
+
+.hero-buttons .btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-weight: 700;
+    margin-right: 10px;
+}
+
+.hero-buttons .btn-primary {
+    background-color: #13daec;
+    color: #0d1a1b;
+}
+
+.hero-buttons .btn-secondary {
+    background-color: #e7f2f3;
+    color: #0d1a1b;
+}
+
+.hero-image img {
+    width: 300px;
+    height: 300px;
+    border-radius: 0.75rem;
+    object-fit: cover;
+}
+
+/* About Section */
+#about {
+    padding: 60px 20px;
+}
+
+#about h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+#about ul {
+    list-style: none;
+    padding: 0;
+}
+
+#about ul li {
+    background: url('data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27%2313daec%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3cpath d=%27M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z%27/%3e%3c/svg%3e') no-repeat left center;
+    padding-left: 30px;
+    margin-bottom: 10px;
+}
+
+/* Skills Section */
+#skills {
+    padding: 60px 20px;
+}
+
+#skills h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 0.5rem;
+    border: 1px solid #e7f2f3;
+    text-align: center;
+}
+
+.skill-card .material-symbols-outlined {
+    font-size: 3rem;
+    color: #13daec;
+}
+
+.skill-card h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+/* Projects Section */
+#projects {
+    padding: 60px 20px;
+}
+
+#projects h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+#projects ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+/* Contact Section */
+#contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#contact h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.contact-buttons .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 25px;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-weight: 700;
+    margin: 0 5px;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        background-color: #f8fbfc;
+        border-top: 1px solid #e7f2f3;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        text-align: center;
+        padding: 15px 0;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    #hero {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .hero-container {
+        flex-direction: column-reverse;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-image {
+        margin-bottom: 30px;
+    }
+
+    .hero-image img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
